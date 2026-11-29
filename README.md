@@ -10,6 +10,19 @@
   <img src="https://img.shields.io/badge/Physlib-cbd0223-1baf7a?style=for-the-badge" alt="Physlib at commit cbd0223">
 </p>
 
+## Sent upstream
+
+The findings were offered to einsteinpy in [einsteinpy#712](https://github.com/einsteinpy/einsteinpy/issues/712), and the founder asked for one pull request per fix with the evidence attached. Each pull request below has one fix and one test that fails on einsteinpy main, and links back to its bug record, reproducer and Lean theorem here. They were opened on 29 November 2026 and are open.
+
+| Pull request | Bug record | What it fixes |
+| --- | --- | --- |
+| [einsteinpy#715](https://github.com/einsteinpy/einsteinpy/pull/715) | [metric-kerr-dgdx-phiphi-sign](bugs/metric-kerr-dgdx-phiphi-sign.yaml) | The wrong sign in the r derivative of g_phiphi in Kerr, which made three Christoffel symbols wrong by up to 6.5 percent |
+| [einsteinpy#716](https://github.com/einsteinpy/einsteinpy/pull/716) | [geodesic-fantasy-yoshida-order](bugs/geodesic-fantasy-yoshida-order.yaml) | GeodesicIntegrator of order 6 and 8, which converged only at second order and now converges at 5.5 and 7.4 |
+| [einsteinpy#717](https://github.com/einsteinpy/einsteinpy/pull/717) | [geodesic-shadow-no-rays](bugs/geodesic-shadow-no-rays.yaml) | Shadow dropping every ray, because newton started inside the horizon |
+| [einsteinpy#718](https://github.com/einsteinpy/einsteinpy/pull/718) | [metric-quantity-units-not-converted](bugs/metric-quantity-units-not-converted.yaml) | Metric classes reading a mass in solar masses or grams as kilograms |
+
+Earlier pull requests that the Lean proofs here back are [einsteinpy#708](https://github.com/einsteinpy/einsteinpy/pull/708) (lorentz_transform) and [einsteinpy#690](https://github.com/einsteinpy/einsteinpy/pull/690) (the 4-momentum normalizer).
+
 einsteinpy is an Astropy affiliated package for general relativity. This is what it says about the size of a black hole with the mass of the Sun:
 
 ```python
