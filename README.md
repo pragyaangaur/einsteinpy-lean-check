@@ -12,7 +12,7 @@
 
 ## Sent upstream
 
-The findings were offered to einsteinpy in [einsteinpy#712](https://github.com/einsteinpy/einsteinpy/issues/712), and the founder asked for one pull request per fix with the evidence attached. Each pull request below has one fix and one test that fails on einsteinpy main, and links back to its bug record, reproducer and Lean theorem here. They were opened on 29 November 2026 and are open.
+The findings were offered to einsteinpy in [einsteinpy#712](https://github.com/einsteinpy/einsteinpy/issues/712), and the founder asked for one pull request per fix with the evidence attached. Each pull request below has one fix and one test that fails on einsteinpy main, and links back to its bug record, reproducer and Lean theorem here. The first four were opened on 29 November 2026 and the next five on 30 November, and all of them are open.
 
 | Pull request | Bug record | What it fixes |
 | --- | --- | --- |
@@ -20,6 +20,11 @@ The findings were offered to einsteinpy in [einsteinpy#712](https://github.com/e
 | [einsteinpy#716](https://github.com/einsteinpy/einsteinpy/pull/716) | [geodesic-fantasy-yoshida-order](bugs/geodesic-fantasy-yoshida-order.yaml) | GeodesicIntegrator of order 6 and 8, which converged only at second order and now converges at 5.5 and 7.4 |
 | [einsteinpy#717](https://github.com/einsteinpy/einsteinpy/pull/717) | [geodesic-shadow-no-rays](bugs/geodesic-shadow-no-rays.yaml) | Shadow dropping every ray, because newton started inside the horizon |
 | [einsteinpy#718](https://github.com/einsteinpy/einsteinpy/pull/718) | [metric-quantity-units-not-converted](bugs/metric-quantity-units-not-converted.yaml) | Metric classes reading a mass in solar masses or grams as kilograms |
+| [einsteinpy#719](https://github.com/einsteinpy/einsteinpy/pull/719) | [helpers-transformation-matrix-reciprocal](bugs/helpers-transformation-matrix-reciprocal.yaml) | TransformationMatrix taking element-wise reciprocals instead of inverting the Jacobian |
+| [einsteinpy#720](https://github.com/einsteinpy/einsteinpy/pull/720) | [geodesic-embedding-gradient-factor](bugs/geodesic-embedding-gradient-factor.yaml) | The extra factor sqrt(R) in SchwarzschildEmbedding.gradient, which made the surface depend on the unit of length |
+| [einsteinpy#721](https://github.com/einsteinpy/einsteinpy/pull/721) | [tensor-product-zero-index-ignored](bugs/tensor-product-zero-index-ignored.yaml) | tensor_product ignoring a lone index 0 and crashing on a lone index 1 |
+| [einsteinpy#722](https://github.com/einsteinpy/einsteinpy/pull/722) | [tensor-product-negative-index](bugs/tensor-product-negative-index.yaml) | tensor_product returning a wrong tensor of the wrong rank for a negative index |
+| [einsteinpy#723](https://github.com/einsteinpy/einsteinpy/pull/723) | [coordinates-bl-velocity-x0](bugs/coordinates-bl-velocity-x0.yaml) | The Boyer-Lindquist velocity conversion dividing by zero on the plane x = 0 |
 
 Earlier pull requests that the Lean proofs here back are [einsteinpy#708](https://github.com/einsteinpy/einsteinpy/pull/708) (lorentz_transform) and [einsteinpy#690](https://github.com/einsteinpy/einsteinpy/pull/690) (the 4-momentum normalizer).
 
