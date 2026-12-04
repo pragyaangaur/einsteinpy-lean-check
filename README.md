@@ -12,7 +12,7 @@
 
 ## Sent upstream
 
-The findings were offered to einsteinpy in [einsteinpy#712](https://github.com/einsteinpy/einsteinpy/issues/712), and the founder asked for one pull request per fix with the evidence attached. Each pull request below has one fix and one test that fails on einsteinpy main, and links back to its bug record, reproducer and Lean theorem here. The first four were opened on 29 November 2026 and the next five on 30 November, and all of them are open.
+The findings were offered to einsteinpy in [einsteinpy#712](https://github.com/einsteinpy/einsteinpy/issues/712), and the founder asked for one pull request per fix with the evidence attached. Each pull request below has one fix and one test that fails on einsteinpy main, and links back to its bug record, reproducer and Lean theorem here. The first four were opened on 29 November 2026, the next five on 30 November and the last three on 4 December, and all of them are open. The last three group several small fixes each.
 
 | Pull request | Bug record | What it fixes |
 | --- | --- | --- |
@@ -25,6 +25,9 @@ The findings were offered to einsteinpy in [einsteinpy#712](https://github.com/e
 | [einsteinpy#721](https://github.com/einsteinpy/einsteinpy/pull/721) | [tensor-product-zero-index-ignored](bugs/tensor-product-zero-index-ignored.yaml) | tensor_product ignoring a lone index 0 and crashing on a lone index 1 |
 | [einsteinpy#722](https://github.com/einsteinpy/einsteinpy/pull/722) | [tensor-product-negative-index](bugs/tensor-product-negative-index.yaml) | tensor_product returning a wrong tensor of the wrong rank for a negative index |
 | [einsteinpy#723](https://github.com/einsteinpy/einsteinpy/pull/723) | [coordinates-bl-velocity-x0](bugs/coordinates-bl-velocity-x0.yaml) | The Boyer-Lindquist velocity conversion dividing by zero on the plane x = 0 |
+| [einsteinpy#724](https://github.com/einsteinpy/einsteinpy/pull/724) | [utils-dual-div-zero-over-zero](bugs/utils-dual-div-zero-over-zero.yaml), [utils-dual-div-overflow](bugs/utils-dual-div-overflow.yaml), [utils-dual-pow-zero-at-zero](bugs/utils-dual-pow-zero-at-zero.yaml), [utils-dual-eq-plain-number](bugs/utils-dual-eq-plain-number.yaml), [utils-dual-jacobian-diagonal-overflow](bugs/utils-dual-jacobian-diagonal-overflow.yaml) | Five edge cases in DualNumber and _jacobian_g |
+| [einsteinpy#725](https://github.com/einsteinpy/einsteinpy/pull/725) | [geodesic-shadow-root-int-mass](bugs/geodesic-shadow-root-int-mass.yaml) | Shadow truncating the mass to int(mass) in its root equation |
+| [einsteinpy#726](https://github.com/einsteinpy/einsteinpy/pull/726) | [coordinates-bl-error-message](bugs/coordinates-bl-error-message.yaml), [curvature-stress-energy-change-config-class](bugs/curvature-stress-energy-change-config-class.yaml) | The Boyer-Lindquist error printing a placeholder, and StressEnergyMomentumTensor.change_config returning an EinsteinTensor |
 
 Earlier pull requests that the Lean proofs here back are [einsteinpy#708](https://github.com/einsteinpy/einsteinpy/pull/708) (lorentz_transform) and [einsteinpy#690](https://github.com/einsteinpy/einsteinpy/pull/690) (the 4-momentum normalizer).
 
